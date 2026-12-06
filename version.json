@@ -1,0 +1,8 @@
+{
+  "versionCode": 28,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/mzohaib8182r-rgb/Sky-Dodge-releases/releases/download/v1.0.1/SkyDodge.apk",
+  "sha256": "ebd027c718d4cfa262711ae59fe9b042bf77a15b1995bdf0f8fa5138683b912d",
+  "forceUpdate": false,
+  "releaseNotes": "Show retry path when forced update metadata is insecure"
+}
