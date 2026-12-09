@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/mzohaib8182r-rgb/Sky-Dodge-releases/releases/download/v1.0.2/SkyDodge.apk",
-  "sha256": "d2846e86cbec08ad48ea6d2fbc5df5e504acd878ce3937a3f53d5ed77ed5de63",
+  "versionCode": 34,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/mzohaib8182r-rgb/Sky-Dodge-releases/releases/download/v1.1.0/SkyDodge.apk",
+  "sha256": "cab46ddcfa402be7d2cebaddbb1e8c13a8797208017393d368ea9031e386add9",
   "forceUpdate": false,
-  "releaseNotes": "Show retry path when forced update metadata is insecure"
+  "releaseNotes": "v1.1: pause button, per-ship best score, smoother gameplay"
 }
