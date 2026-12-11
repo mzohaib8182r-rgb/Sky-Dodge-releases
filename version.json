@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/mzohaib8182r-rgb/Sky-Dodge-releases/releases/download/v1.1.1/SkyDodge.apk",
-  "sha256": "9237e0b657b73f13506258371b66883742364362bf532f82f598bde0c5a6971c",
+  "versionCode": 40,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/mzohaib8182r-rgb/Sky-Dodge-releases/releases/download/v1.1.2/SkyDodge.apk",
+  "sha256": "5a779dfd4cd7835545e96c2a4a87cb00ed77afe1e107d1236f55d23dbb7ac0cc",
   "forceUpdate": false,
-  "releaseNotes": "Fix repeat update download and stale thread"
+  "releaseNotes": "Add ad load retry and diagnostics"
 }
