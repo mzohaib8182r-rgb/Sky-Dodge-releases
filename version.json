@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/mzohaib8182r-rgb/Sky-Dodge-releases/releases/download/v1.1.2/SkyDodge.apk",
-  "sha256": "5a779dfd4cd7835545e96c2a4a87cb00ed77afe1e107d1236f55d23dbb7ac0cc",
+  "versionCode": 42,
+  "versionName": "1.1.3",
+  "apkUrl": "https://github.com/mzohaib8182r-rgb/Sky-Dodge-releases/releases/download/v1.1.3/SkyDodge.apk",
+  "sha256": "f21ca3c0df64f6fe8605527d0686b38d8549c2a0cc3a7c2c6c77e511283cdd1e",
   "forceUpdate": false,
-  "releaseNotes": "Add ad load retry and diagnostics"
+  "releaseNotes": "Faster game over popup and more reliable ad loading"
 }
